@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Immachii ❤️</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+  overflow-x:hidden;
+}
+
+.front{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.front h1{
+  font-size:30px;
+  color:white;
+}
+
+button{
+  margin-top:20px;
+  padding:12px 28px;
+  font-size:16px;
+  border:none;
+  border-radius:25px;
+  background:white;
+  color:#e91e63;
+  cursor:pointer;
+}
+
+.page{
+  display:none;
+  padding:40px 25px;
+  background:#fff;
+  min-height:100vh;
+  position:relative;
+}
+
+.polaroid-container{
+  position:absolute;
+  top:20px;
+  left:20px;
+  display:flex;
+  gap:15px;
+}
+
+.polaroid{
+  background:#fff;
+  padding:10px 10px 25px 10px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.3);
+  width:120px;
+  transform:rotate(-6deg);
+}
+
+.polaroid:nth-child(2){
+  transform:rotate(8deg);
+}
+
+.polaroid img{
+  width:100%;
+  height:auto;
+}
+
+.deco{
+  position:absolute;
+  font-size:25px;
+  opacity:0.6;
+}
+
+.deco1{ top:10px; right:20px; }
+.deco2{ bottom:20px; left:20px; }
+.deco3{ bottom:30px; right:30px; }
+
+.message{
+  margin-top:200px;
+  font-size:17px;
+  line-height:1.7;
+  color:#333;
+}
+</style>
+</head>
+
+<body>
+
+<div class="front" id="front">
+  <h1>Happy Birthday Immachii 😚💋❤️</h1>
+  <button onclick="openPage()">Open 💖</button>
+</div>
+
+<div class="page" id="main">
+
+  <div class="deco deco1">🎂</div>
+  <div class="deco deco2">💐</div>
+  <div class="deco deco3">✨</div>
+
+  <div class="polaroid-container">
+    <div class="polaroid">
+      <img src="photo1.jpg">
+    </div>
+    <div class="polaroid">
+      <img src="photo2.jpg">
+    </div>
+  </div>
+
+  <div class="message">
+    <h2>Happy Birthday Immachiyee 😚❤️🎂</h2>
+
+    Inn ingalude special day aan lle 😌✨. Ink parayan illedh ithrollu —
+    ee lokathil innod ettavum ishttomum, ente karyathil ettavum caringum
+    ulladh igalkk mathram aanu 💖.
+    Njan janicha divasam muthal 👶 inn vare,
+    ente ella santhosham 😊 um ella kashtapadaalim 😔 um
+    ingal inte koode ninnknu 🥹🫵🏻.
+
+    <br><br>
+
+    Ente oru chiri kananum vendi ningal ethra kashtapettu 🥹❤️.
+    Njan ninglude value aryadhe irunnappozhum igal enne support cheythu.
+    Ente ella vijayathinum 🏆✨ reason igal thanne aanu.
+
+    <br><br>
+
+    Njan ethra valarnnalum,
+    njan eppozhum igle kunju kuttiyan ttoo 🤗❤️.
+    Love you forever immmmaachhiyyeeee 😌❤️💐
+  </div>
+
+</div>
+
+<script>
+function openPage(){
+  document.getElementById("front").style.display="none";
+  document.getElementById("main").style.display="block";
+}
+</script>
+
+</body>
+</html>
